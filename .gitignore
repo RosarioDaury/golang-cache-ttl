@@ -1,0 +1,46 @@
+# --- Secrets & local config ---
+.env
+.env.*
+!.env.example
+
+# --- Go build / test ---
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+vendor/
+go.work
+go.work.sum
+
+# --- Binaries often produced at repo root ---
+/main
+/migrate
+/tmp/main
+
+# --- Air live reload ---
+tmp/
+
+# --- IDE / editor ---
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+# --- Debug ---
+__debug_bin
+debug

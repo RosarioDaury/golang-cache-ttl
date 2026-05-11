@@ -20,9 +20,8 @@ type Config struct {
 }
 
 func LoadConfig() *Config {
-	err := godotenv.Load(".env")
-	if err != nil {
-		log.Fatal("Error loading .env file")
+	if err := godotenv.Load(".env"); err != nil {
+		log.Println("config: .env not loaded (using process env only):", err)
 	}
 
 	return &Config{
